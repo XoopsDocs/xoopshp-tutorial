@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS XoopsHP Tutorial
+  structure:
+    - type: space
+      key: space-en
+      title: English
+      path: en
+      default: true
+      content:
+        directory: ./
+        language: en
+    - type: space
+      key: space-ja
+      title: 日本語
+      path: ja
+      content:
+        directory: ./ja
+        language: ja
